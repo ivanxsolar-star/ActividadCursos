@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="reticula">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="curso" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nombre" type="xs:string"/>
+                            <xs:element name="semestre" type="xs:integer"/>
+                            <xs:element name="creditos" type="xs:integer"/>
+                            <xs:element name="docente" type="xs:string"/>
+                            <xs:element name="horario" type="xs:string"/>
+                            <xs:element name="aula" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="carrera" type="xs:string"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
